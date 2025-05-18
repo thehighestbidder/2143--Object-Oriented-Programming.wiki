@@ -1,8 +1,7 @@
 **[Home]]**
 * [[Classes and Objects]]
-* [[Encapsulation]]
+* [[Abstraction]]
 * [[Inheritance]]
 * [[Polymorphism]]
-* [LAbstraction]]
 * [[Composition & Aggregation]]
 *[[Basic Design Principles in Software Developmemt]]
