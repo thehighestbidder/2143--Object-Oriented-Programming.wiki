@@ -1,4 +1,4 @@
-**[Home]]**
+**[[Home]]**
 * [[Classes and Objects]]
 * [[Abstraction]]
 * [[Inheritance]]
