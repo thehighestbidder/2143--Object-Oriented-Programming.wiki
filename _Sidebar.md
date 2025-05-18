@@ -1,5 +1,5 @@
-Home
-Core OOP Concepts
+# Home
+## Core OOP Concepts
     Classes and Objects
     Instance Variables
     Methods
