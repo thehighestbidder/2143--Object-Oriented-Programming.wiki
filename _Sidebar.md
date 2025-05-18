@@ -4,5 +4,4 @@
 * [[Inheritance]]
 * [[Polymorphism]]
 * [[Composition & Aggregation]]
-
-*[[Basic Design Principles in Software Developmemt]]
+* [[Basic Design Principles in Software Developmemt]]
